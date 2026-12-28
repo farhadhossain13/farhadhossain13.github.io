@@ -2,96 +2,67 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
+      value: Md. Farhad Hossain
+    - name: Position
+      value: Assistant Professor, Department of ETE, CUET
+    - name: Email
+      value: farhad.hossain@cuet.ac.bd
     - name: Languages
-      value: English, German
+      value: Bengali, English
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: M.Sc. in Electronics and Telecommunication Engineering
+      institution: Chittagong University of Engineering and Technology (CUET), Chattogram, Bangladesh
+      year: 2022 - 2024
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - "Thesis: Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design (Supervised by Prof. Dr. Md. Azad Hossain)."
+    - title: B.Sc. in Electronics and Telecommunication Engineering
+      institution: Chittagong University of Engineering and Technology (CUET), Chattogram, Bangladesh
+      year: 2014 - 2018
       description:
-        - Description 1.
-        - Description 2.
+        - Merit Award (technical scholarship each semester).
+        - Obtained GPA 4.00 (out of 4.00) in consecutive two terms.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Assistant Professor
+      institution: Department of Electronics and Telecommunication Engineering, CUET
+      year: 2023 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+        - Teaching undergraduate courses in Electronics, Electromagnetics, and Digital Communication.
+        - Conducting research in 5G/mmWave antenna design, MIMO arrays, and machine learning.
+        - Assistant Provost, Shaheed Tareq Huda Hall, CUET.
+    - title: Lecturer
+      institution: Department of Electronics and Telecommunication Engineering, CUET
+      year: 2019 - 2022
 
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 1921
+    - year: 2014 - 2018
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
+        - Merit Award, Chittagong University of Engineering and Technology (technical scholarship each semester)
+    - year: 2017
       items:
-        - Max Planck Medal
+        - 1st Prize, Project Competition at ETE Day’17
 
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Antenna Design and Optimization
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - 5G sub-6 GHz and mmWave microstrip patch and MIMO array antennas.
+        - Beam-steering, beam-switching, and polarization-reconfigurable antennas.
+    - title: Machine Learning in Communication Systems
       items:
-        - Description 1.
-        - Description 2.
+        - Predictive modeling and optimization for antenna design.
+        - Deep learning for medical imaging, remote sensing, and NLP.
 
-- title: Other Interests
+- title: Technical Skills
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - <u>Programming:</u> Python, MATLAB, LaTeX
+    - <u>Simulation Tools:</u> ADS, HFSS

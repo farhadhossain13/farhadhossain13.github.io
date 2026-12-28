@@ -6,7 +6,7 @@
     "email": "farhad.hossain@cuet.ac.bd",
     "phone": "",
     "url": "https://farhadhossain13.github.io/",
-    "summary": "Assistant Professor at the Department of Electronics and Telecommunication Engineering, CUET. Specializing in antenna design, academic research, and teaching.",
+    "summary": "Assistant Professor at the Department of Electronics and Telecommunication Engineering, CUET. Specializing in antenna design, machine learning applications in wireless communication, academic research, and teaching.",
     "location": {
       "address": "Department of Electronics and Telecommunication Engineering, CUET",
       "postalCode": "4349",
@@ -14,22 +14,50 @@
       "countryCode": "BD",
       "region": "Bangladesh"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "username": "PHHjMc0AAAAJ",
+        "url": "https://scholar.google.com/citations?user=PHHjMc0AAAAJ"
+      },
+      {
+        "network": "ORCID",
+        "username": "0000-0001-6436-7483",
+        "url": "https://orcid.org/0000-0001-6436-7483"
+      },
+      {
+        "network": "Scopus",
+        "username": "57946229500",
+        "url": "https://www.scopus.com/authid/detail.uri?authorId=57946229500"
+      },
+      {
+        "network": "ResearchGate",
+        "username": "Md-Hossain-118",
+        "url": "https://www.researchgate.net/profile/Md-Hossain-118"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "farhadete13",
+        "url": "https://www.linkedin.com/in/farhadete13"
+      }
+    ]
   },
   "work": [
     {
       "name": "Chittagong University of Engineering and Technology",
-      "position": "Assistant Professor",
-      "url": "",
+      "position": "Assistant Professor, Dept. of ETE",
+      "url": "https://cuet.ac.bd/profile/faculty-member/md-farhad-hossain",
       "startDate": "2023-01-01",
       "endDate": "",
-      "summary": "",
-      "highlights": []
+      "summary": "Teaching undergraduate courses in Electronics, Electromagnetics, and Digital Communication while leading research in antenna design and machine learning.",
+      "highlights": [
+        "Also serves as Assistant Provost, Shaheed Tareq Huda Hall, CUET."
+      ]
     },
     {
       "name": "Chittagong University of Engineering and Technology",
-      "position": "Lecturer",
-      "url": "",
+      "position": "Lecturer, Dept. of ETE",
+      "url": "https://cuet.ac.bd/profile/faculty-member/md-farhad-hossain",
       "startDate": "2019-01-01",
       "endDate": "2022-12-31",
       "summary": "",
@@ -40,18 +68,20 @@
     {
       "institution": "Chittagong University of Engineering and Technology",
       "location": "Chattogram, Bangladesh",
-      "url": "",
+      "url": "https://cuet.ac.bd/",
       "area": "Electronics and Telecommunication Engineering",
       "studyType": "M.Sc.",
       "startDate": "2022-01-01",
       "endDate": "2024-12-19",
       "score": "",
-      "courses": []
+      "courses": [
+        "Thesis: Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design (Supervised by Prof. Dr. Md. Azad Hossain)"
+      ]
     },
     {
       "institution": "Chittagong University of Engineering and Technology",
       "location": "Chattogram, Bangladesh",
-      "url": "",
+      "url": "https://cuet.ac.bd/",
       "area": "Electronics and Telecommunication Engineering",
       "studyType": "B.Sc.",
       "startDate": "2014-01-01",
@@ -62,87 +92,220 @@
   ],
   "publications": [
     {
-      "name": "A simple feed orthogonal excitation x-band dual circular polarized microstrip patch array antenna",
-      "publisher": "International Journal of Electrical & Computer Engineering",
-      "releaseDate": "2024",
+      "name": "Tri-Band Microstrip Patch Antenna with Toyota-Logo Patch and Audi-Logo DGS for X-Band Radar and Navigation Applications",
+      "publisher": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",
+      "releaseDate": "2026-04",
+      "url": "https://doi.org/10.1109/QPAIN69676.2026.11546232",
+      "summary": ""
+    },
+    {
+      "name": "Design and Optimization of a Multiband Microstrip Patch Antenna for Wi-Fi 7 Applications",
+      "publisher": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",
+      "releaseDate": "2026-04",
+      "url": "https://doi.org/10.1109/QPAIN69676.2026.11546219",
+      "summary": ""
+    },
+    {
+      "name": "Design and Performance Comparison of 4-bit Ripple-Carry and Carry-Look-Ahead Adder in 90-nm CMOS VLSI Technology",
+      "publisher": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",
+      "releaseDate": "2026-04",
       "url": "",
+      "summary": ""
+    },
+    {
+      "name": "Dual-Band Slot-Loaded Microstrip Patch Antenna for 5G mmWave and Ka-Band Applications",
+      "publisher": "2025 28th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2025-12",
+      "url": "https://doi.org/10.1109/ICCIT68739.2025.11491460",
+      "summary": ""
+    },
+    {
+      "name": "Dome-Shaped Patch Antenna with U-shaped Meta-material Absorber for MIMO Isolation Enhancement",
+      "publisher": "2025 28th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2025-12",
+      "url": "https://doi.org/10.1109/ICCIT68739.2025.11491486",
+      "summary": ""
+    },
+    {
+      "name": "CST-Logo Shaped Super Wideband Microstrip Antenna with ML-Driven Gain Prediction for Next-Generation Wireless Systems",
+      "publisher": "2025 IEEE International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE)",
+      "releaseDate": "2025-12",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "name": "Dual Band Quad-port D-shaped Slot MIMO Antenna Array for K and Ka Bands Application",
+      "publisher": "2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS)",
+      "releaseDate": "2025-10",
+      "url": "https://doi.org/10.1109/COMPAS67506.2025.11381777",
+      "summary": ""
+    },
+    {
+      "name": "Performance Analysis of Machine Learning Models for Predicting Return Loss in 5G Microstrip Patch Array Antenna Design",
+      "publisher": "2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
+      "releaseDate": "2025-02",
+      "url": "https://doi.org/10.1109/ECCE64574.2025.11013986",
+      "summary": "M.Sc. related research."
+    },
+    {
+      "name": "A Residual Attention U-Net Approach for High-Resolution Satellite Image Segmentation",
+      "publisher": "2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
+      "releaseDate": "2025-02",
+      "url": "https://doi.org/10.1109/ECCE64574.2025.11013405",
+      "summary": ""
+    },
+    {
+      "name": "An Attention-based Hybrid Deep Learning Approach for Skin Lesion Classification",
+      "publisher": "2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
+      "releaseDate": "2025-02",
+      "url": "https://doi.org/10.1109/ECCE64574.2025.11013133",
+      "summary": ""
+    },
+    {
+      "name": "Design and Optimization of a Configurable Pixelated Antenna Using a Genetic Algorithm",
+      "publisher": "2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
+      "releaseDate": "2025-02",
+      "url": "https://doi.org/10.1109/ECCE64574.2025.11012949",
+      "summary": ""
+    },
+    {
+      "name": "Design of a 4-port Half-Circular AVA MIMO Antenna for Efficient Radar and Sensing Applications",
+      "publisher": "2025 International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
+      "releaseDate": "2025-02",
+      "url": "https://doi.org/10.1109/ECCE64574.2025.11013226",
+      "summary": ""
+    },
+    {
+      "name": "Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design",
+      "publisher": "M.Sc. Thesis, Department of Electronics and Telecommunication Engineering, CUET",
+      "releaseDate": "2025-01",
+      "url": "",
+      "summary": "Supervised by Prof. Dr. Md. Azad Hossain."
+    },
+    {
+      "name": "Dual-Band Quad-Element mmWave MIMO Antenna with Parallel-Aligned Slots for 5G Applications",
+      "publisher": "2024 27th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2024-12",
+      "url": "https://ieeexplore.ieee.org/document/11021779",
+      "summary": ""
+    },
+    {
+      "name": "A Leaf-shaped Antipodal Vivaldi Antenna for Robust Wireless Communications in Industrial IoT Applications",
+      "publisher": "2024 27th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2024-12",
+      "url": "https://ieeexplore.ieee.org/document/11022581",
+      "summary": ""
+    },
+    {
+      "name": "A Polarization Reconfigurable Circular Patch Antenna with Tuning Stub and Crescent Slot",
+      "publisher": "2024 27th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2024-12",
+      "url": "https://ieeexplore.ieee.org/document/11022564",
+      "summary": ""
+    },
+    {
+      "name": "Optimizing Resource-Scarce Language Question Generation on Bengali: A Comparative Study of Transformer-Based Models",
+      "publisher": "2024 27th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2024-12",
+      "url": "https://ieeexplore.ieee.org/document/11021824",
+      "summary": ""
+    },
+    {
+      "name": "Enhancing Bilingual Sarcasm Detection with an Advanced Ensemble Model: A Dual-Language Deep Learning Framework",
+      "publisher": "2024 27th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2024-12",
+      "url": "https://ieeexplore.ieee.org/document/11022366",
+      "summary": ""
+    },
+    {
+      "name": "Semantic Segmentation in Satellite Imagery: An Attentive U-Net Approach",
+      "publisher": "2024 2nd International Conference on Information and Communication Technology (ICICT), IEEE",
+      "releaseDate": "2024",
+      "url": "https://ieeexplore.ieee.org/document/10839725",
+      "summary": ""
+    },
+    {
+      "name": "Modified D Shaped Dual-Band Microstrip Patch Antenna for 5G Ka Band Application",
+      "publisher": "2024 3rd International Conference on Advancement in Electrical and Electronic Engineering (ICAEEE), IEEE",
+      "releaseDate": "2024-04",
+      "url": "https://ieeexplore.ieee.org/document/10561691",
       "summary": ""
     },
     {
       "name": "Phase delay through slot-line beam switching microstrip patch array antenna design for sub-6 GHz 5G band applications",
-      "publisher": "International Journal of Electrical & Computer Engineering",
-      "releaseDate": "2024",
-      "url": "",
+      "publisher": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "releaseDate": "2024-04",
+      "url": "https://ijece.iaescore.com/index.php/IJECE/article/view/34336",
+      "summary": "M.Sc. related research."
+    },
+    {
+      "name": "A simple feed orthogonal excitation X-band dual circular polarized microstrip patch array antenna",
+      "publisher": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "releaseDate": "2024-04",
+      "url": "https://ijece.iaescore.com/index.php/IJECE/article/view/33919",
       "summary": ""
     },
     {
       "name": "A 5G beam-steering microstrip array antenna using both-sided microwave integrated circuit technology",
-      "publisher": "International Journal of Electrical & Computer Engineering",
-      "releaseDate": "2024",
-      "url": "",
+      "publisher": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "releaseDate": "2024-02",
+      "url": "https://ijece.iaescore.com/index.php/IJECE/article/view/32510",
+      "summary": "M.Sc. related research."
+    },
+    {
+      "name": "Design and characterization of a circularly polarized microstrip-line-fed slot array antenna for S-band applications",
+      "publisher": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "releaseDate": "2023-12",
+      "url": "https://ijece.iaescore.com/index.php/IJECE/article/view/31517",
       "summary": ""
     },
     {
-      "name": "Design and characterization of a circularly polarized microstrip-line-fed slot array antenna for s-band applications",
-      "publisher": "International Journal of Electrical and Computer Engineering",
-      "releaseDate": "2023",
-      "url": "",
+      "name": "A Four-Element Patch Array Antenna for Direction of Arrival (DOA) Estimation with Beam Switching Applications",
+      "publisher": "2023 26th International Conference on Computer and Information Technology (ICCIT), IEEE",
+      "releaseDate": "2023-12",
+      "url": "https://ieeexplore.ieee.org/document/10441023",
       "summary": ""
     },
     {
-      "name": "Modified d shaped dual-band microstrip patch antenna for 5G ka band application",
-      "publisher": "3rd International Conference on Advancement in Electrical and Electronic Engineering (ICAEEE), IEEE",
-      "releaseDate": "2024",
-      "url": "",
+      "name": "An X-Band Dual Circular Polarized Single Feed Three-Element Microstrip Patch Array Antenna",
+      "publisher": "2023 6th International Conference on Electrical Information and Communication Technology (EICT), IEEE",
+      "releaseDate": "2023-12",
+      "url": "https://ieeexplore.ieee.org/document/10427652",
       "summary": ""
     },
     {
-      "name": "An x-band dual circular polarized single feed three-element microstrip patch array antenna",
-      "publisher": "6th International Conference on Electrical Information and Communication Technology (EICT), IEEE",
-      "releaseDate": "2023",
-      "url": "",
+      "name": "A Polarization Reconfigurable Cockroach Shaped Microstrip Patch Antenna for WLAN Applications",
+      "publisher": "2023 IEEE 9th International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE)",
+      "releaseDate": "2023-11",
+      "url": "https://ieeexplore.ieee.org/document/10456419",
       "summary": ""
     },
     {
-      "name": "A four-element patch array antenna for direction of arrival (DOA) estimation with beam switching applications",
-      "publisher": "26th International Conference on Computer and Information Technology (ICCIT), IEEE",
-      "releaseDate": "2023",
-      "url": "",
+      "name": "Design and Characterization of a Ring Shaped Circular Polarized Microstrip Patch Antenna for X Band Applications",
+      "publisher": "2022 4th International Conference on Electrical, Computer & Telecommunication Engineering (ICECTE), IEEE",
+      "releaseDate": "2022-12",
+      "url": "https://ieeexplore.ieee.org/document/10114542",
       "summary": ""
     },
     {
-      "name": "A polarization reconfigurable cockroach shaped microstrip patch antenna for WLAN applications",
-      "publisher": "9th International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE), IEEE",
-      "releaseDate": "2023",
-      "url": "",
+      "name": "Brain Tumor Classification from MRI Images Using Convolutional Neural Network",
+      "publisher": "2021 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET)",
+      "releaseDate": "2021-09",
+      "url": "https://www.researchgate.net/publication/355724740_Brain_Tumor_Classification_from_MRI_Images_Using_Convolutional_Neural_Network",
       "summary": ""
     },
     {
-      "name": "Design and characterization of a ring shaped circular polarized microstrip patch antenna for x band applications",
-      "publisher": "4th International Conference on Electrical, Computer & Telecommunication Engineering (ICECTE), IEEE",
-      "releaseDate": "2022",
-      "url": "",
+      "name": "A Color and Texture Based Approach for the Detection and Classification of Plant Leaf Disease Using KNN Classifier",
+      "publisher": "2019 International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
+      "releaseDate": "2019-02",
+      "url": "https://www.researchgate.net/publication/332583993_A_Color_and_Texture_Based_Approach_for_the_Detection_and_Classification_of_Plant_Leaf_Disease_Using_KNN_Classifier",
       "summary": ""
     },
     {
-      "name": "Brain tumor classification from MRI images using convolutional neural network",
-      "publisher": "IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET), IEEE",
-      "releaseDate": "2021",
-      "url": "",
-      "summary": ""
-    },
-    {
-      "name": "A color and texture based approach for the detection and classification of plant leaf disease using KNN classifier",
-      "publisher": "International Conference on Electrical, Computer and Communication Engineering (ECCE), IEEE",
-      "releaseDate": "2019",
-      "url": "",
-      "summary": ""
-    },
-    {
-      "name": "An approach for the detection and classification of tumor cells from bone MRI using wavelet transform and KNN classifier",
-      "publisher": "International Conference on Innovation in Engineering and Technology (ICIET), IEEE",
-      "releaseDate": "2018",
-      "url": "",
+      "name": "An Approach for the Detection and Classification of Tumor Cells from Bone MRI Using Wavelet Transform and KNN Classifier",
+      "publisher": "2018 International Conference on Innovation in Engineering and Technology (ICIET), IEEE",
+      "releaseDate": "2018-12",
+      "url": "https://www.researchgate.net/publication/331593517_An_Approach_for_the_Detection_and_Classification_of_Tumor_Cells_from_Bone_MRI_Using_Wavelet_Transform_and_KNN_Classifier",
       "summary": ""
     }
   ],
@@ -253,11 +416,11 @@
   "references": [
     {
       "name": "Prof. Dr. Md. Azad Hossain",
-      "reference": "Professor and Head, Dept. of ETE, CUET."
+      "reference": "Professor and Head, Dept. of ETE, CUET. Email: azad@cuet.ac.bd"
     },
     {
       "name": "Dr. Md. Saiful Islam",
-      "reference": "Associate Professor, Dept. of ETE, CUET."
+      "reference": "Associate Professor, Dept. of ETE, CUET. Email: saiful05eee@cuet.ac.bd"
     }
   ]
 }
