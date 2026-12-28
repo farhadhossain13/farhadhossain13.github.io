@@ -15,11 +15,10 @@ category: current
 </div>
 
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/emf/EmWave.png" title="Electromagnetics Wave" class="img-fluid rounded z-depth-1" %}
-    </div>
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/emf/EmWave.png" title="Electromagnetics Wave" class="img-fluid rounded z-depth-1" %}
+  </div>
 </div>
-
 
 <div class="row mt-4">
   <div class="col-sm-6">
@@ -42,15 +41,15 @@ category: current
 </div>
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/emf/MagneticFieldLines.jpg" title="Magnetic Field Lines" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/emf/DipoleAntennaWave.jpg" title="Dipole Antenna Wave" class="img-fluid rounded z-depth-1" %}
-    </div>
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/emf/MagneticFieldLines.jpg" title="Magnetic Field Lines" class="img-fluid rounded z-depth-1" %}
+  </div>
+  <div class="col-sm-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/emf/DipoleAntennaWave.jpg" title="Dipole Antenna Wave" class="img-fluid rounded z-depth-1" %}
+  </div>
 </div>
 <div class="caption">
-    Learning can be messy, but in the end, it's just fine.
+  Learning can be messy, but in the end, it's just fine.
 </div>
 
 <div class="row mt-4">

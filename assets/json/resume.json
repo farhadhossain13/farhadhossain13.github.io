@@ -50,9 +50,7 @@
       "startDate": "2023-01-01",
       "endDate": "",
       "summary": "Teaching undergraduate courses in Electronics, Electromagnetics, and Digital Communication while leading research in antenna design and machine learning.",
-      "highlights": [
-        "Also serves as Assistant Provost, Shaheed Tareq Huda Hall, CUET."
-      ]
+      "highlights": ["Also serves as Assistant Provost, Shaheed Tareq Huda Hall, CUET."]
     },
     {
       "name": "Chittagong University of Engineering and Technology",
@@ -74,9 +72,7 @@
       "startDate": "2022-01-01",
       "endDate": "2024-12-19",
       "score": "",
-      "courses": [
-        "Thesis: Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design (Supervised by Prof. Dr. Md. Azad Hossain)"
-      ]
+      "courses": ["Thesis: Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design (Supervised by Prof. Dr. Md. Azad Hossain)"]
     },
     {
       "institution": "Chittagong University of Engineering and Technology",
@@ -366,35 +362,19 @@
   "skills": [
     {
       "name": "Languages",
-      "keywords": [
-        "Bengali",
-        "English"
-      ]
+      "keywords": ["Bengali", "English"]
     },
     {
       "name": "Coding",
-      "keywords": [
-        "Python",
-        "MATLAB",
-        "LaTeX"
-      ]
+      "keywords": ["Python", "MATLAB", "LaTeX"]
     },
     {
       "name": "Simulation",
-      "keywords": [
-        "ADS",
-        "HFSS"
-      ]
+      "keywords": ["ADS", "HFSS"]
     },
     {
       "name": "Miscellaneous",
-      "keywords": [
-        "Academic research",
-        "Teaching",
-        "Training",
-        "Consultation",
-        "LaTeX typesetting and publishing"
-      ]
+      "keywords": ["Academic research", "Teaching", "Training", "Consultation", "LaTeX typesetting and publishing"]
     }
   ],
   "languages": [

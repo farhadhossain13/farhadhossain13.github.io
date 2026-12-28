@@ -2,37 +2,36 @@
  * Themes
  ******************************************************************************/
 
- @use "sass:color";
+@use "sass:color";
 
- :root {
-   --global-bg-color: #ffffff; /* Pure white background */
-   --global-code-bg-color: #f8f9fa; /* Light gray for code blocks */
-   --global-text-color: #2c3e50; /* Dark gray text */
-   --global-theme-color: #e63946; /* Bright red for primary accents */
-   --global-hover-color: #ff6b6b; /* Light red for hover states */
-   --global-hover-text-color: #ffffff; /* White hover text */
-   --global-footer-bg-color: #d32f2f; /* Footer background dark red */
-   --global-footer-text-color: #ffffff; /* White footer text */
-   --global-footer-link-color: #e63946; /* Footer links in red */
-   --global-divider-color: rgba(44, 62, 80, 0.1); /* Subtle divider line */
-   --global-card-bg-color: #ffffff; /* Card background in white */
-   --global-highlight-color: #e63946; /* Highlight red */
-   --global-back-to-top-bg-color: rgba(230, 57, 70, 0.9); /* Back-to-top button red */
-   --global-back-to-top-text-color: #ffffff; /* Back-to-top button text */
- }
- 
- html[data-theme="dark"] {
-   --global-bg-color: #2c3e50; /* Dark gray background */
-   --global-code-bg-color: #343a40; /* Dark gray for code */
-   --global-text-color: #f8f9fa; /* Light text */
-   --global-theme-color: #e63946; /* Bright red for accents */
-   --global-hover-color: #ff6b6b; /* Lighter red for hover states */
-   --global-hover-text-color: #ffffff; /* White for hover contrast */
-   --global-footer-bg-color: #d32f2f; /* Footer background dark red */
-   --global-footer-text-color: #f8f9fa; /* Footer light text */
-   --global-divider-color: rgba(255, 255, 255, 0.1); /* Subtle white divider */
-   --global-card-bg-color: #343a40; /* Dark gray for cards */
-   --global-back-to-top-bg-color: rgba(255, 255, 255, 0.4); /* Back-to-top button white */
-   --global-back-to-top-text-color: #2c3e50; /* Dark gray text */
- }
- 
+:root {
+  --global-bg-color: #ffffff; /* Pure white background */
+  --global-code-bg-color: #f8f9fa; /* Light gray for code blocks */
+  --global-text-color: #2c3e50; /* Dark gray text */
+  --global-theme-color: #e63946; /* Bright red for primary accents */
+  --global-hover-color: #ff6b6b; /* Light red for hover states */
+  --global-hover-text-color: #ffffff; /* White hover text */
+  --global-footer-bg-color: #d32f2f; /* Footer background dark red */
+  --global-footer-text-color: #ffffff; /* White footer text */
+  --global-footer-link-color: #e63946; /* Footer links in red */
+  --global-divider-color: rgba(44, 62, 80, 0.1); /* Subtle divider line */
+  --global-card-bg-color: #ffffff; /* Card background in white */
+  --global-highlight-color: #e63946; /* Highlight red */
+  --global-back-to-top-bg-color: rgba(230, 57, 70, 0.9); /* Back-to-top button red */
+  --global-back-to-top-text-color: #ffffff; /* Back-to-top button text */
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #2c3e50; /* Dark gray background */
+  --global-code-bg-color: #343a40; /* Dark gray for code */
+  --global-text-color: #f8f9fa; /* Light text */
+  --global-theme-color: #e63946; /* Bright red for accents */
+  --global-hover-color: #ff6b6b; /* Lighter red for hover states */
+  --global-hover-text-color: #ffffff; /* White for hover contrast */
+  --global-footer-bg-color: #d32f2f; /* Footer background dark red */
+  --global-footer-text-color: #f8f9fa; /* Footer light text */
+  --global-divider-color: rgba(255, 255, 255, 0.1); /* Subtle white divider */
+  --global-card-bg-color: #343a40; /* Dark gray for cards */
+  --global-back-to-top-bg-color: rgba(255, 255, 255, 0.4); /* Back-to-top button white */
+  --global-back-to-top-text-color: #2c3e50; /* Dark gray text */
+}

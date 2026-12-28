@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Completed my **M.Sc. in Electronics and Telecommunication Engineering** at CUET (December 2024). My thesis, *Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design* (supervised by Prof. Dr. Md. Azad Hossain), is archived in the CUET institutional repository.
+Completed my **M.Sc. in Electronics and Telecommunication Engineering** at CUET (December 2024). My thesis, _Machine Learning Assisted Beam-Steering Microstrip Patch Array Antenna Design_ (supervised by Prof. Dr. Md. Azad Hossain), is archived in the CUET institutional repository.

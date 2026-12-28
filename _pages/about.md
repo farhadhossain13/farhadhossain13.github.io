@@ -28,10 +28,9 @@ Mr. Hossain holds an M.Sc. and a B.Sc. in Electronics and Telecommunication Engi
 His research portfolio includes significant contributions to the intersection of machine learning and communication systems. He has authored several papers on topics such as predictive modeling for antenna performance, beam-switching microstrip designs, and neural network applications in image processing. His work has been published in reputed journals and presented at leading international conferences.
 
 Mr. Hossain’s research interests encompass:
+
 - **Antenna Design and Optimization**: Development of innovative solutions for 5G, mmWave, and satellite communication systems.
 - **Machine Learning in Communication Systems**: Predictive modeling, optimization techniques, and neural network applications.
 - **Electromagnetic Simulation**: Advanced analysis using industry-standard tools like ADS, HFSS, and CST.
 
 Beyond research, he is deeply committed to teaching and mentoring students, equipping them with the skills to excel in both academia and industry. His passion for innovation and academic excellence continues to drive his contributions to the fields of electronics, telecommunications, and machine learning.
-
-
