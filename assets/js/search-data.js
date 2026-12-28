@@ -41,17 +41,6 @@ ninja.data = [{
           window.location.href = "/blog/2024/photo-gallery/";
         
       },
-    },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-      
-        title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-        
-      },
     },{id: "post-a-post-with-tabs",
       
         title: "a post with tabs",
@@ -272,17 +261,6 @@ ninja.data = [{
           window.location.href = "/blog/2022/giscus-comments/";
         
       },
-    },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-      
-        title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-        
-      },
     },{id: "post-a-post-with-redirect",
       
         title: "a post with redirect",
@@ -382,16 +360,38 @@ ninja.data = [{
           window.location.href = "/blog/2015/formatting-and-links/";
         
       },
-    },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+    },{id: "news-graduated-with-a-b-sc-in-electronics-and-telecommunication-engineering-from-cuet-awarded-the-merit-award-technical-scholarship-in-every-semester-and-achieved-a-gpa-of-4-00-4-00-in-two-consecutive-terms",
+          title: 'Graduated with a B.Sc. in Electronics and Telecommunication Engineering from CUET. Awarded the...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-joined-the-department-of-electronics-and-telecommunication-engineering-at-cuet-as-a-lecturer",
+          title: 'Joined the Department of Electronics and Telecommunication Engineering at CUET as a Lecturer....',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-completed-the-five-course-deep-learning-specialization-on-coursera",
+          title: 'Completed the five-course Deep Learning Specialization on Coursera.',
+          description: "",
+          section: "News",},{id: "news-promoted-to-assistant-professor-in-the-department-of-electronics-and-telecommunication-engineering-at-chittagong-university-of-engineering-and-technology-cuet",
+          title: 'Promoted to Assistant Professor in the Department of Electronics and Telecommunication Engineering at...',
+          description: "",
+          section: "News",},{id: "news-three-journal-articles-were-published-in-the-international-journal-of-electrical-and-computer-engineering-ijece-vol-14-2024-covering-sub-6-ghz-5g-beam-steering-beam-switching-microstrip-patch-array-antennas-and-x-band-dual-circularly-polarized-arrays",
+          title: 'Three journal articles were published in the International Journal of Electrical and Computer...',
+          description: "",
+          section: "News",},{id: "news-five-papers-were-presented-at-iccit-2024-spanning-5g-mmwave-mimo-antennas-antipodal-vivaldi-antennas-for-industrial-iot-polarization-reconfigurable-patch-antennas-bengali-question-generation-and-bilingual-sarcasm-detection",
+          title: 'Five papers were presented at ICCIT 2024, spanning 5G mmWave MIMO antennas, antipodal...',
+          description: "",
+          section: "News",},{id: "news-completed-my-m-sc-in-electronics-and-telecommunication-engineering-at-cuet-december-2024-my-thesis-machine-learning-assisted-beam-steering-microstrip-patch-array-antenna-design-supervised-by-prof-dr-md-azad-hossain-is-archived-in-the-cuet-institutional-repository",
+          title: 'Completed my M.Sc. in Electronics and Telecommunication Engineering at CUET (December 2024). My...',
+          description: "",
+          section: "News",},{id: "news-five-papers-were-presented-at-ecce-2025-cuet-chattogram-including-first-author-work-on-performance-analysis-of-machine-learning-models-for-predicting-return-loss-in-5g-microstrip-patch-array-antenna-design-and-collaborations-in-pixelated-antennas-mimo-radar-antennas-satellite-segmentation-and-skin-lesion-classification",
+          title: 'Five papers were presented at ECCE 2025 (CUET, Chattogram), including first-author work on...',
+          description: "",
+          section: "News",},{id: "news-our-paper-on-a-dual-band-quad-port-d-shaped-slot-mimo-antenna-array-for-k-and-ka-bands-application-was-presented-at-ieee-compas-2025",
+          title: 'Our paper on a Dual Band Quad-port D-shaped Slot MIMO Antenna Array for...',
+          description: "",
+          section: "News",},{id: "news-two-papers-on-5g-mmwave-ka-band-and-mimo-metamaterial-antennas-were-presented-at-iccit-2025-and-one-paper-on-an-ml-driven-super-wideband-antenna-was-presented-at-wiecon-ece-2025-in-cox-s-bazar-bangladesh",
+          title: 'Two papers on 5G mmWave/Ka-band and MIMO metamaterial antennas were presented at ICCIT...',
+          description: "",
+          section: "News",},{id: "news-three-papers-co-authored-at-cuet-were-presented-at-the-2026-ieee-2nd-international-conference-on-quantum-photonics-artificial-intelligence-amp-amp-networking-qpain-in-chattogram-bangladesh-covering-tri-band-x-band-radar-antennas-wi-fi-7-multiband-antennas-and-90-nm-cmos-vlsi-adders",
+          title: 'Three papers co-authored at CUET were presented at the 2026 IEEE 2nd International...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
