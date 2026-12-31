@@ -1,7 +1,7 @@
 ---
 layout: page
-title: ETE 207 – Electromagnetic Fields and Wave
-description: A core course that builds foundational understanding of electric and magnetic field behavior in space and time.
+title: ETE 207 – Electromagnetic Fields and Waves
+description: Core undergraduate course on vector calculus, electrostatics, magnetostatics, Maxwell's equations, and EM wave propagation at CUET.
 img: assets/img/emf/ElectricFieldLine.png
 importance: 2
 category: current
@@ -49,17 +49,18 @@ category: current
   </div>
 </div>
 <div class="caption">
-  Learning can be messy, but in the end, it's just fine.
+  Visualizing electric, magnetic, and radiated dipole fields.
 </div>
 
 <div class="row mt-4">
   <div class="col-sm-12">
     <h4>🧭 Topics Covered</h4>
     <ul>
-      <li>Vector Calculus: Grad, Div, Curl in cylindrical and spherical coordinates</li>
-      <li>Electrostatics and Magnetostatics</li>
-      <li>Maxwell’s Equations and EM Wave Equations</li>
-      <li>Plane Wave Propagation</li>
+      <li>Vector Calculus: Grad, Div, Curl, Divergence and Stokes' Theorems in Cartesian, cylindrical, and spherical coordinates</li>
+      <li>Electrostatics: Gauss's law, potential, boundary conditions, capacitance, Poisson's and Laplace's equations</li>
+      <li>Magnetostatics: Biot-Savart and Ampere's laws, vector potential, inductance, and magnetic boundary conditions</li>
+      <li>Time-Varying Fields & Maxwell’s Equations: Faraday's law, displacement current, and Poynting theorem</li>
+      <li>Plane Wave Propagation: Propagation in free space, dielectrics, and conductors; reflection and refraction</li>
     </ul>
   </div>
 </div>

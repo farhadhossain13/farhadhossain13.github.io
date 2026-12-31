@@ -1,11 +1,10 @@
-// Check if the user is on a Mac and update the shortcut key for search accordingly
+// Keyboard shortcut modal trigger stays available (Ctrl+K / Cmd+K); keep button label as "Search".
 document.addEventListener("readystatechange", () => {
   if (document.readyState === "interactive") {
-    let isMac = navigator.platform.toUpperCase().indexOf("MAC") >= 0;
     let shortcutKeyElement = document.querySelector("#search-toggle .nav-link");
-    if (shortcutKeyElement && isMac) {
-      // use the unicode for command key
-      shortcutKeyElement.innerHTML = '&#x2318; k <i class="ti ti-search"></i>';
+    if (shortcutKeyElement) {
+      let isMac = navigator.platform.toUpperCase().indexOf("MAC") >= 0;
+      shortcutKeyElement.parentElement.setAttribute("title", isMac ? "Search (Cmd+K)" : "Search (Ctrl+K)");
     }
   }
 });

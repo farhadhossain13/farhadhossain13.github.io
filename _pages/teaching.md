@@ -2,7 +2,7 @@
 layout: page
 title: Teaching
 permalink: /teaching/
-description: Materials for courses I have taught.
+description: Undergraduate courses and teaching materials by Md. Farhad Hossain at the Department of ETE, CUET — Electronics II, Electromagnetic Fields and Waves, and Digital Communication.
 nav: true
 nav_order: 6
 display_categories: [current, past]

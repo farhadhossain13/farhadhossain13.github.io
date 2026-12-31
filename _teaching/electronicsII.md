@@ -1,7 +1,7 @@
 ---
 layout: page
 title: ETE 201 – Electronics II
-description: A core course on analog electronics, focusing on amplifier and filter design.
+description: Core undergraduate analog electronics course covering BJT/FET frequency response, power amplifiers, op-amps, active filters, and IC 555 circuits at CUET.
 img: assets/img/electronicsII/home_icon.jpg
 importance: 1
 category: current

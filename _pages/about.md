@@ -2,6 +2,8 @@
 layout: about
 title: About
 permalink: /
+description: Official academic profile of Md. Farhad Hossain, Assistant Professor of Electronics and Telecommunication Engineering at CUET, Bangladesh. Research in 5G/mmWave antennas and machine learning.
+keywords: Md. Farhad Hossain, CUET, ETE, Assistant Professor, antenna design, machine learning, beam-steering, 5G mmWave
 subtitle: <a href='https://cuet.ac.bd/profile/faculty-member/md-farhad-hossain'>Assistant Professor</a>, Department of Electronics and Telecommunication Engineering, CUET
 
 profile:
@@ -19,7 +21,7 @@ selected_papers: true
 social: true
 ---
 
-### Biography
+## Biography
 
 Md. Farhad Hossain is an Assistant Professor in the Department of Electronics and Telecommunication Engineering at Chittagong University of Engineering and Technology (CUET), Chattogram, Bangladesh. With over seven years of academic and research experience, he specializes in antenna design, machine learning applications, and advanced communication technologies.
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: ETE 305 & 306 – Digital Communication
-description: Digital modulation, multiplexing, and lab applications
+description: Theory and sessional lab covering sampling, PCM, line coding, digital modulation (ASK/PSK/FSK/QAM), BER, and spread spectrum at CUET.
 img: assets/img/dcom/PskWithSatellite.png
 importance: 3
 category: current
@@ -55,10 +55,10 @@ category: current
   <div class="col-sm-12">
     <h4>🧭 Theory Topics</h4>
     <ul>
-      <li>Modulation Techniques: ASK, PSK, DPSK, FSK, QPSK, QAM</li>
-      <li>Sampling Theory: Nyquist rate, Aliasing, PCM, DPCM</li>
-      <li>Spread Spectrum, CDMA, OFDM</li>
-      <li>TDM, Error analysis, and Eye diagrams</li>
+      <li>Sampling Theory: Nyquist criterion, aliasing, signal reconstruction, PAM, PWM, PPM, PCM, and DPCM</li>
+      <li>Baseband Transmission: Line coding (NRZ, RZ, Manchester), Inter-Symbol Interference (ISI), and matched filters</li>
+      <li>Digital Modulation Techniques: ASK, PSK, DPSK, FSK, QPSK, and QAM</li>
+      <li>Spread Spectrum, CDMA, OFDM, TDM, error analysis, and eye diagrams</li>
     </ul>
   </div>
 </div>
@@ -67,7 +67,7 @@ category: current
 
 <div class="row">
   <div class="col-sm-12">
-    <h2>🔬 ETE 306 – Digital Communication (Lab)</h2>
+    <h2>🔬 ETE 306 – Digital Communication Sessional (Lab)</h2>
     <p><strong>Gist:</strong> Practical implementation and experiments in digital communication.</p>
     <ul>
       <li>Implement ASK, PSK, FSK, QAM using lab modules</li>
