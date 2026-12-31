@@ -10,22 +10,29 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-publications",
-          title: "publications",
-          description: "",
+          title: "Publications",
+          description: "Peer-reviewed journal articles and IEEE conference publications by Md. Farhad Hossain on antenna design, 5G/mmWave, MIMO, and machine learning.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-news",
+          title: "News",
+          description: "Latest academic updates, publications, conferences, and milestones of Md. Farhad Hossain at CUET.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/news/";
+          },
         },{id: "nav-cv",
-          title: "cv",
-          description: "Find the pdf version of CV here.",
+          title: "CV",
+          description: "Curriculum Vitae of Md. Farhad Hossain — education, academic positions, publications, awards, and technical skills at CUET.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "Materials for courses I have taught.",
+          description: "Undergraduate courses and teaching materials by Md. Farhad Hossain at the Department of ETE, CUET — Electronics II, Electromagnetic Fields and Waves, and Digital Communication.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -440,17 +447,17 @@ ninja.data = [{
               window.location.href = "/projects/9_project/";
             },},{id: "teaching-ete-305-amp-306-digital-communication",
           title: 'ETE 305 &amp;amp; 306 – Digital Communication',
-          description: "Digital modulation, multiplexing, and lab applications",
+          description: "Theory and sessional lab covering sampling, PCM, line coding, digital modulation (ASK/PSK/FSK/QAM), BER, and spread spectrum at CUET.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/dcom/";
             },},{id: "teaching-ete-201-electronics-ii",
           title: 'ETE 201 – Electronics II',
-          description: "A core course on analog electronics, focusing on amplifier and filter design.",
+          description: "Core undergraduate analog electronics course covering BJT/FET frequency response, power amplifiers, op-amps, active filters, and IC 555 circuits at CUET.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/electronicsII/";
-            },},{id: "teaching-ete-207-electromagnetic-fields-and-wave",
-          title: 'ETE 207 – Electromagnetic Fields and Wave',
-          description: "A core course that builds foundational understanding of electric and magnetic field behavior in space and time.",
+            },},{id: "teaching-ete-207-electromagnetic-fields-and-waves",
+          title: 'ETE 207 – Electromagnetic Fields and Waves',
+          description: "Core undergraduate course on vector calculus, electrostatics, magnetostatics, Maxwell&#39;s equations, and EM wave propagation at CUET.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/emf/";
             },},{
